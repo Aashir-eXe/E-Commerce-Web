@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="admin.css">
+    <title>E-Commerce Web</title>
+</head>
+<body>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-logo"><i class="fa-solid fa-a"></i><i class="fa-solid fa-s"></i><i class="fa-solid fa-h"></i></a>
+                <button class="navbar-toogle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                  </button>
+                  <ul class="navbar-menu">
+                <li><a href="admin.html" class="active">Admin <i class="fa-solid fa-shield"></i> </a></li>
+                    <li><a href="index.html"><i class="fa-solid fa-h"></i><i class="fa-solid fa-o"></i><i class="fa-solid fa-m"></i><i class="fa-solid fa-e"></i> <i class="fa-solid fa-house"></i></a></li>
+                
+            </ul>
+
+
+    </div>
+  </nav>    
+  <div id="adminPanel">
+    <h2>Add Product</h2>
+    <input type="text" id="pName" placeholder="Product Name">
+    <input type="text" id="pImg" placeholder="Image URL">
+    <input type="number" id="pPrice" placeholder="Price">
+    <button onclick="addProduct()">Add Product</button>
+    <hr>
+
+    
+</body>
+
+<script src="admin.js"></script>
+</html> 
+
